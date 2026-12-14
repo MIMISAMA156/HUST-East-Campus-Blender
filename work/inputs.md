@@ -53,9 +53,14 @@ render.py 会跳过已完成的编号帧，可把 1 和 1440 改为任意连续�
 blender -b --factory-startup --python-exit-code 9 -P work/command_master.py
 Copy-Item -LiteralPath outputs/HUST_East_Campus.blend -Destination work/packedBase.blend
 blender -b --factory-startup --python-exit-code 9 -P work/command_expand.py
+blender -b --factory-startup --python-exit-code 9 -P work/release.py
+blender -b --factory-startup --python-exit-code 9 -P work/views.py -- only
+blender -b --factory-startup --python-exit-code 9 -P work/audit.py
 ```
 
-合并后的文件为 work/expanded.blend。检查后可作为新的主工程。文字轮廓会根据实际字体变化，渲染器版本、显卡、降噪器及颜色管理配置也会影响像素值。
+合并后的中间文件为 work/expanded.blend。release.py 会将最终工程写入 outputs/HUST_East_Campus.blend。只在新建的目录中运行，避免覆盖已修改的工程。文字轮廓会根据实际字体变化，渲染器版本、显卡、降噪器及颜色管理配置也会影响像素值。
+
+Release 提供的是原制作工程的路径清理版，内嵌文本保留制作期间的脚本快照。重新生成时请以仓库或完整制作包中的代码为准。为避免 Blender 4.5.17 在复制场景后退出时发生内存释放错误，开源版 expansion.py 为每个场景单独创建视图层、合成器和序列数据，共享原有模型与配乐。已在 Windows 上从空白米制工程重建，核对三个场景的镜头标记和内嵌媒体，并试渲第 198 帧。
 
 交付时另用一个独立的后台 Blender 实例运行 work/release.py，重开合并文件、更新河口静帧机位并写出 HUST_East_Campus.blend。运行前请注意它会写入同名交付文件。work/views.py 可在独立进程中用 only 参数核对三个场景，用 preview 参数重绘 23 个静帧机位的导览图。work/audit.py 使用 audio 或 still 参数可分别进行声音重导出或低分辨率试渲。
 
