@@ -1,0 +1,24 @@
+Added objects 282, placed faces 311127, mesh instances 247
+教学 01 · 图形计算机房   EV +0.34, nearest 0.9613 m to E04 · 导视与移门 • 04.01
+教学 02 · 曲面实验   EV +0.21, nearest 0.6656 m to E04 · 转椅 · 绒灰
+教学 03 · 开放阅览室   EV +0.02, nearest 0.9532 m to E04 · 通顶书柜 0
+教学 04 · 翻页声   EV -0.24, nearest 1.3330 m to E04 · 吸声吊顶与地面 • 2
+教学 05 · 书架之间   EV +0.00, nearest 1.3835 m to E04 · 弯木椅 · 绒灰.005
+教学 06 · 白板研讨课   EV +0.15, nearest 0.4783 m to E04 · 绿植 1 · 1.549
+教学 07 · 最短路问题   EV +0.11, nearest 0.9634 m to E04 · 弯木椅 · 绒灰.012
+教学 08 · 东翼共享廊   EV -0.06, nearest 0.6542 m to E04 · 共享长廊 · 压纹采光墙
+E04 · caps: True
+E04 · display0: True
+E04 · display1: True
+E04 · display2: True
+E04 · display3: True
+E04 · lecture: True
+E04 · notes: True
+E04 · print0: True
+E04 · print1: True
+E04 · print2: True
+E04 · reading: True
+E04 · sign0: True
+E04 · sign1: True
+E04 · sign2: True
+E04 · whiteboard: True

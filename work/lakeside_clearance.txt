@@ -1,0 +1,23 @@
+Mesh objects 1390 different base meshes 128 base faces 121115
+Invalid meshes []
+Active shot camera preserved, markers preserved, idempotence check passed.
+Existing tree intersections with boardwalk []
+New near-shore plant and stone intersections with boardwalk []
+Water lily intersections with boardwalk []
+Overlapping lily/lotus objects 0 []
+Water lily lowest points, metres above water (min,max) (-0.0010783720016478426, -0.00043988704681385826)
+03 观景座椅 minimum support z 0.1850000023841858
+04 铜雕 · 栖鹭 minimum support z 0.1850000023841858
+05 湿地解说 minimum support z 0.1850000023841858
+Overlap 03 观景座椅 04 铜雕 · 栖鹭 0
+Overlap 03 观景座椅 05 湿地解说 0
+Overlap 04 铜雕 · 栖鹭 05 湿地解说 0
+03 观景座椅 support sample count 64 min/max deck distance 0.0 0.0
+04 铜雕 · 栖鹭 support sample count 122 min/max deck distance 0.0 0.002218
+05 湿地解说 support sample count 7 min/max deck distance 0.0 0.0
+Camera 听荷 | 01 栈道全景 (-171.66, 154.99, 22.7) 26.0 exposure 0.62 target alignment 1.0 first surface 听荷 · 02 望湖栈道 · 菠萝格 4 45.4829
+Camera 听荷 | 02 栖鹭铜雕 (-142.023, 124.211, 1.743) 32.0 exposure 0.62 target alignment 1.0 first surface 听荷 · 04 铜雕 · 栖鹭 · 青铜 3.9367
+Camera 听荷 | 03 睡莲微距 (-145.4108, 125.8629, -0.722) 53.0 exposure 0.48 target alignment 1.0 first surface 听荷 · 白睡莲.002 0.8337
+Camera 听荷 | 04 浅水生境 (-138.742, 123.298, 1.657) 61.0 exposure 0.721 target alignment 1.0 first surface 听荷 · 05 湿地解说 · 墨绿 3.6061
+Timeline bindings untouched [(1, '01  湖溪初照'), (145, '02  两翼'), (289, '03  校园漫游'), (433, '04  穿行'), (577, '05  红庭'), (649, '06  序厅'), (721, '07  共鸣'), (793, '08  追光'), (865, '09  折翼'), (1009, '10  树影'), (1153, '11  远眺'), (1297, '12  灯火')]
+Elapsed seconds 9.64

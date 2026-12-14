@@ -1,0 +1,445 @@
+{
+  "source": {
+    "renderer": "Blender 4.5.17 LTS / Cycles OptiX",
+    "native_size": [
+      1920,
+      1080
+    ],
+    "total": 1440,
+    "unique_graded_hashes": 1440,
+    "first_written": "2026-12-14T22:11:59",
+    "last_written": "2026-12-14T23:26:19",
+    "renders": [
+      {
+        "shot": 1,
+        "frames": 144,
+        "samples": [
+          22
+        ],
+        "seconds": 408.31,
+        "mean_time": 2.835,
+        "max_time": 5.156
+      },
+      {
+        "shot": 2,
+        "frames": 144,
+        "samples": [
+          24
+        ],
+        "seconds": 388.16,
+        "mean_time": 2.696,
+        "max_time": 2.985
+      },
+      {
+        "shot": 3,
+        "frames": 144,
+        "samples": [
+          21
+        ],
+        "seconds": 414.81,
+        "mean_time": 2.881,
+        "max_time": 3.063
+      },
+      {
+        "shot": 4,
+        "frames": 144,
+        "samples": [
+          23
+        ],
+        "seconds": 443.57,
+        "mean_time": 3.08,
+        "max_time": 3.641
+      },
+      {
+        "shot": 5,
+        "frames": 72,
+        "samples": [
+          23
+        ],
+        "seconds": 255.22,
+        "mean_time": 3.545,
+        "max_time": 5.344
+      },
+      {
+        "shot": 6,
+        "frames": 72,
+        "samples": [
+          20
+        ],
+        "seconds": 231.7,
+        "mean_time": 3.218,
+        "max_time": 3.719
+      },
+      {
+        "shot": 7,
+        "frames": 72,
+        "samples": [
+          22
+        ],
+        "seconds": 250.27,
+        "mean_time": 3.476,
+        "max_time": 3.985
+      },
+      {
+        "shot": 8,
+        "frames": 72,
+        "samples": [
+          19
+        ],
+        "seconds": 192.63,
+        "mean_time": 2.675,
+        "max_time": 3.171
+      },
+      {
+        "shot": 9,
+        "frames": 72,
+        "samples": [
+          22
+        ],
+        "seconds": 269.81,
+        "mean_time": 3.747,
+        "max_time": 7.469
+      },
+      {
+        "shot": 10,
+        "frames": 72,
+        "samples": [
+          22
+        ],
+        "seconds": 232.3,
+        "mean_time": 3.226,
+        "max_time": 3.469
+      },
+      {
+        "shot": 11,
+        "frames": 144,
+        "samples": [
+          22
+        ],
+        "seconds": 502.33,
+        "mean_time": 3.488,
+        "max_time": 3.781
+      },
+      {
+        "shot": 12,
+        "frames": 144,
+        "samples": [
+          26
+        ],
+        "seconds": 451.48,
+        "mean_time": 3.135,
+        "max_time": 3.5
+      },
+      {
+        "shot": 13,
+        "frames": 144,
+        "samples": [
+          25
+        ],
+        "seconds": 391.04,
+        "mean_time": 2.716,
+        "max_time": 3.14
+      }
+    ]
+  },
+  "Between_Two_Wings.mp4": {
+    "name": "Between_Two_Wings.mp4",
+    "bytes": 302295385,
+    "sha256": "d3727ebd0b1ddf980867a71844eb761d2cd0e7f8244f6265aeaa6f9f0494c235",
+    "video": {
+      "codec_name": "h264",
+      "profile": "High",
+      "width": 1920,
+      "height": 1080,
+      "r_frame_rate": "24/1",
+      "avg_frame_rate": "24/1",
+      "nb_frames": "1440",
+      "duration": "60.000000",
+      "pix_fmt": "yuv420p",
+      "color_space": "bt709"
+    },
+    "sound": {
+      "codec_name": "aac",
+      "channels": 2,
+      "sample_rate": "48000",
+      "duration": "60.000000",
+      "bits_per_sample": 0
+    },
+    "tag": "GPT 6.3 astra",
+    "decoded": 1440,
+    "unique_preview_hashes": 1439,
+    "min_luma_main": 44.27123263888889,
+    "max_luma_main": 162.9856597222222,
+    "shots": [
+      {
+        "shot": 1,
+        "start": 1,
+        "end": 144,
+        "low_delta": 0.046822916666666665,
+        "median_delta": 6.014652777777778,
+        "high_delta": 6.582361111111111,
+        "max_change_frame": 135
+      },
+      {
+        "shot": 2,
+        "start": 145,
+        "end": 288,
+        "low_delta": 2.3803993055555557,
+        "median_delta": 2.7494791666666667,
+        "high_delta": 3.7676215277777776,
+        "max_change_frame": 266
+      },
+      {
+        "shot": 3,
+        "start": 289,
+        "end": 432,
+        "low_delta": 4.064045138888889,
+        "median_delta": 9.110243055555555,
+        "high_delta": 11.329461805555555,
+        "max_change_frame": 391
+      },
+      {
+        "shot": 4,
+        "start": 433,
+        "end": 576,
+        "low_delta": 3.5600520833333333,
+        "median_delta": 5.065850694444444,
+        "high_delta": 5.735138888888889,
+        "max_change_frame": 499
+      },
+      {
+        "shot": 5,
+        "start": 577,
+        "end": 648,
+        "low_delta": 4.498975694444445,
+        "median_delta": 6.959079861111111,
+        "high_delta": 8.234340277777777,
+        "max_change_frame": 613
+      },
+      {
+        "shot": 6,
+        "start": 649,
+        "end": 720,
+        "low_delta": 2.4096006944444444,
+        "median_delta": 3.620329861111111,
+        "high_delta": 4.062673611111111,
+        "max_change_frame": 697
+      },
+      {
+        "shot": 7,
+        "start": 721,
+        "end": 792,
+        "low_delta": 2.1597569444444447,
+        "median_delta": 3.0275173611111112,
+        "high_delta": 3.335486111111111,
+        "max_change_frame": 759
+      },
+      {
+        "shot": 8,
+        "start": 793,
+        "end": 864,
+        "low_delta": 8.305642361111111,
+        "median_delta": 14.153576388888888,
+        "high_delta": 15.929322916666667,
+        "max_change_frame": 811
+      },
+      {
+        "shot": 9,
+        "start": 865,
+        "end": 936,
+        "low_delta": 9.565920138888888,
+        "median_delta": 18.229635416666667,
+        "high_delta": 23.855763888888887,
+        "max_change_frame": 898
+      },
+      {
+        "shot": 10,
+        "start": 937,
+        "end": 1008,
+        "low_delta": 7.5480729166666665,
+        "median_delta": 13.393263888888889,
+        "high_delta": 15.350625,
+        "max_change_frame": 954
+      },
+      {
+        "shot": 11,
+        "start": 1009,
+        "end": 1152,
+        "low_delta": 4.965503472222222,
+        "median_delta": 6.881006944444445,
+        "high_delta": 7.419479166666667,
+        "max_change_frame": 1100
+      },
+      {
+        "shot": 12,
+        "start": 1153,
+        "end": 1296,
+        "low_delta": 3.0961284722222224,
+        "median_delta": 4.322847222222222,
+        "high_delta": 4.8057638888888885,
+        "max_change_frame": 1234
+      },
+      {
+        "shot": 13,
+        "start": 1297,
+        "end": 1440,
+        "low_delta": 0.00010416666666666667,
+        "median_delta": 1.7940972222222222,
+        "high_delta": 2.5488715277777776,
+        "max_change_frame": 1421
+      }
+    ],
+    "min_one_second_rms": 0.004054184537380934,
+    "sample_peak": 0.826856791973114
+  },
+  "Between_Two_Wings_Clean_ProRes.mov": {
+    "name": "Between_Two_Wings_Clean_ProRes.mov",
+    "bytes": 1414327107,
+    "sha256": "c7da29bf599eded258e81b9091e97834793bfad27015c212c0e29c4ad460f65b",
+    "video": {
+      "codec_name": "prores",
+      "profile": "HQ",
+      "width": 1920,
+      "height": 1080,
+      "r_frame_rate": "24/1",
+      "avg_frame_rate": "24/1",
+      "nb_frames": "1440",
+      "duration": "60.000000",
+      "pix_fmt": "yuv422p10le",
+      "color_space": "bt709"
+    },
+    "sound": {
+      "codec_name": "pcm_s24le",
+      "channels": 2,
+      "sample_rate": "48000",
+      "duration": "60.000000",
+      "bits_per_sample": 24
+    },
+    "tag": "GPT 6.3 astra",
+    "decoded": 1440,
+    "unique_preview_hashes": 1440,
+    "min_luma_main": 44.322361111111114,
+    "max_luma_main": 162.8853298611111,
+    "shots": [
+      {
+        "shot": 1,
+        "start": 1,
+        "end": 144,
+        "low_delta": 4.820486111111111,
+        "median_delta": 6.87203125,
+        "high_delta": 7.629913194444445,
+        "max_change_frame": 78
+      },
+      {
+        "shot": 2,
+        "start": 145,
+        "end": 288,
+        "low_delta": 2.5242881944444444,
+        "median_delta": 3.494947916666667,
+        "high_delta": 3.7915972222222223,
+        "max_change_frame": 230
+      },
+      {
+        "shot": 3,
+        "start": 289,
+        "end": 432,
+        "low_delta": 4.026597222222223,
+        "median_delta": 9.05048611111111,
+        "high_delta": 11.258923611111111,
+        "max_change_frame": 391
+      },
+      {
+        "shot": 4,
+        "start": 433,
+        "end": 576,
+        "low_delta": 3.52984375,
+        "median_delta": 5.036284722222222,
+        "high_delta": 5.6936631944444445,
+        "max_change_frame": 499
+      },
+      {
+        "shot": 5,
+        "start": 577,
+        "end": 648,
+        "low_delta": 4.461701388888889,
+        "median_delta": 6.9105034722222225,
+        "high_delta": 8.188055555555556,
+        "max_change_frame": 613
+      },
+      {
+        "shot": 6,
+        "start": 649,
+        "end": 720,
+        "low_delta": 2.41203125,
+        "median_delta": 3.607690972222222,
+        "high_delta": 4.016059027777778,
+        "max_change_frame": 699
+      },
+      {
+        "shot": 7,
+        "start": 721,
+        "end": 792,
+        "low_delta": 2.1684722222222224,
+        "median_delta": 3.0284722222222222,
+        "high_delta": 3.3493229166666665,
+        "max_change_frame": 759
+      },
+      {
+        "shot": 8,
+        "start": 793,
+        "end": 864,
+        "low_delta": 8.271649305555556,
+        "median_delta": 14.064184027777777,
+        "high_delta": 15.835815972222223,
+        "max_change_frame": 811
+      },
+      {
+        "shot": 9,
+        "start": 865,
+        "end": 936,
+        "low_delta": 9.518385416666666,
+        "median_delta": 18.1759375,
+        "high_delta": 23.75015625,
+        "max_change_frame": 898
+      },
+      {
+        "shot": 10,
+        "start": 937,
+        "end": 1008,
+        "low_delta": 7.485,
+        "median_delta": 13.313489583333334,
+        "high_delta": 15.285260416666667,
+        "max_change_frame": 954
+      },
+      {
+        "shot": 11,
+        "start": 1009,
+        "end": 1152,
+        "low_delta": 4.912065972222222,
+        "median_delta": 6.782864583333334,
+        "high_delta": 7.343697916666667,
+        "max_change_frame": 1100
+      },
+      {
+        "shot": 12,
+        "start": 1153,
+        "end": 1296,
+        "low_delta": 3.0680555555555555,
+        "median_delta": 4.287604166666667,
+        "high_delta": 4.753541666666667,
+        "max_change_frame": 1234
+      },
+      {
+        "shot": 13,
+        "start": 1297,
+        "end": 1440,
+        "low_delta": 1.4313888888888888,
+        "median_delta": 2.355190972222222,
+        "high_delta": 2.595642361111111,
+        "max_change_frame": 1340
+      }
+    ],
+    "min_one_second_rms": 0.00407725665718317,
+    "sample_peak": 0.8269990682601929
+  }
+}

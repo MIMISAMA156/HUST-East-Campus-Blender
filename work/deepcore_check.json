@@ -1,0 +1,27 @@
+{
+  "stats": {
+    "cuts": 60,
+    "meshes": 84,
+    "triangles": 223204,
+    "risers": 432,
+    "flights": 32,
+    "portals": 18,
+    "landings": 36,
+    "cars": 4,
+    "parking": 50,
+    "piers": 65,
+    "pads": 175,
+    "lights": 44,
+    "vehicles": 18,
+    "guide_cameras": 6
+  },
+  "walked_treads": 1200,
+  "through_rays": 2700,
+  "doors": 216,
+  "headroom": 3.9778355922698974,
+  "void_fail": [],
+  "geometry": [],
+  "gateway": [],
+  "stairs": [],
+  "garage": []
+}

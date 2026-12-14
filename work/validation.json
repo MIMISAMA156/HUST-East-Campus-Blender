@@ -1,0 +1,13 @@
+{
+  "HUST_East_Campus.blend": "6000b539650142257ca8f021934e0d580e29503f26ca59644a941eee262a3c84",
+  "Between_Two_Wings_OST.wav": "9e46d96190d1d7c467a57ba3a45f6a31f533398dee14f34804642d91e7773a90",
+  "views": 23,
+  "master": "01  |  秋水连廊 · 设计主场景",
+  "frame_range": [
+    1,
+    1440
+  ],
+  "fps": 24,
+  "audio_groups": 7,
+  "validation": "Native Blender readback, 13 film cameras, 23 study cameras, image data and stereo tracks packed, 1440 individual renders. The subject is an artistic reconstruction."
+}
